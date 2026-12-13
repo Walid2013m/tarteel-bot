@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ترتيل | بوت القرآن لديسكورد</title>
+  <meta name="description" content="بوت ديسكورد يشغل القرآن الكريم على مدار الساعة، مع أذكار يومية وختمة جماعية ومسابقات.">
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar wrap">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="" width="42" height="42"> ترتيل</a>
+    <nav>
+      <a href="#features">المميزات</a>
+      <a href="#commands">الأوامر</a>
+      <a class="btn small" data-invite>أضف البوت</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div>
+        <h1>القرآن الكريم في سيرفرك على مدار الساعة</h1>
+        <p>ترتيل يدخل الروم الصوتي ويقرأ المصحف كاملاً من الفاتحة إلى الناس، بأربعة قرّاء تختار منهم.</p>
+        <div class="actions">
+          <a class="btn" data-invite>أضف البوت إلى سيرفرك</a>
+          <a class="btn ghost" href="#commands">شوف الأوامر</a>
+        </div>
+      </div>
+      <img class="logo" src="img/logo.png" alt="شعار بوت ترتيل" width="360" height="360">
+    </section>
+
+    <section id="features" class="wrap">
+      <h2>المميزات</h2>
+      <div class="grid">
+        <article><h3>تلاوة متواصلة</h3><p>ثبّت البوت في روم، ويرجع له لحاله إذا انقطع.</p></article>
+        <article><h3>أذكار يومية</h3><p>ذكر بصورة مرتبة كل يوم في الروم الذي تختاره.</p></article>
+        <article><h3>ختمة جماعية</h3><p>الأعضاء يتقاسمون الأجزاء الثلاثين ويتابعون الإنجاز.</p></article>
+        <article><h3>مسابقة قرآنية</h3><p>اسمع مقطعاً واحزر اسم السورة.</p></article>
+        <article><h3>لوحة شرف</h3><p>أكثر الأعضاء استماعاً وإنجازاً ونقاطاً.</p></article>
+        <article><h3>أربعة قرّاء</h3><p>العفاسي، ياسر الدوسري، المنشاوي، الحصري.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap shots">
+      <figure><img src="img/card.png" alt="كرت التلاوة وفيه سورة الكهف" loading="lazy" width="1200" height="520"><figcaption>كرت التلاوة</figcaption></figure>
+      <figure><img src="img/dhikr.png" alt="صورة الذكر اليومي" loading="lazy" width="1200" height="750"><figcaption>الذكر اليومي</figcaption></figure>
+    </section>
+
+    <section id="commands" class="wrap">
+      <h2>الأوامر</h2>
+      <p class="hint">اضغط على أي أمر حتى تنسخه.</p>
+      <ul id="list" class="commands"></ul>
+    </section>
+
+    <section class="wrap end">
+      <h2>ابدأ الآن</h2>
+      <p>أضف البوت، ادخل روم صوتي، واكتب <bdi dir="ltr">/play</bdi>.</p>
+      <a class="btn" data-invite>أضف البوت إلى سيرفرك</a>
+    </section>
+  </main>
+
+  <footer class="wrap">ترتيل © <span id="year"></span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
